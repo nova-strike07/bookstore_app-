@@ -1,2 +1,3 @@
 "Book Name | Quantity | Price | Photograph" 
 "Harry Potter | 10 | 499 | harry.jpg" 
+"Percy Jackson | 8 | 399 | percy.jpg" 
